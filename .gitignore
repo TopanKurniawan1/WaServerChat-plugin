@@ -1,0 +1,29 @@
+.gradle/
+build/
+
+# Node.js
+node_modules/
+package-lock.json
+npm-debug.log
+*.log
+
+# Binaries
+binaries/
+*.tar.gz
+*.tar.xz
+*.zip
+node
+node.exe
+
+# WhatsApp Session
+session/
+auth_info/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

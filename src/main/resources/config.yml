@@ -1,0 +1,53 @@
+# WaServerChat Configuration
+# Plugin WA buatan opank with vibe code
+
+# WhatsApp Settings
+whatsapp:
+  enabled: true
+  # Group ID akan auto-detect setelah connect
+  # Atau bisa diisi manual: "120363xxxxx@g.us"
+  group-id: ""
+
+# Socket Communication
+socket:
+  port: 25566
+  host: "localhost"
+  
+# Message Formatting
+messages:
+  # Format pesan dari Minecraft ke WhatsApp
+  minecraft-to-wa: "[MC] {player}: {message}"
+  
+  # Format pesan dari WhatsApp ke Minecraft
+  # Gunakan & untuk color codes (contoh: &b = aqua, &f = white)
+  wa-to-minecraft: "&b[WA] &f{sender}: {message}"
+  
+  # Notifikasi
+  player-join: "&a{player} joined the game (Online: {online}/{max})"
+  player-leave: "&c{player} left the game (Online: {online}/{max})"
+  player-death: "&7{death_message}"
+
+# Features
+features:
+  # Kirim notifikasi join/leave ke WhatsApp
+  send-join-leave: true
+  
+  # Kirim death messages ke WhatsApp
+  send-death-messages: true
+  
+  # Kirim achievement ke WhatsApp
+  send-achievements: false
+
+# Advanced Settings
+advanced:
+  # Auto-reconnect jika disconnect
+  auto-reconnect: true
+  
+  # Max reconnect attempts
+  max-reconnect-attempts: 3
+  
+  # Debug mode (show more logs)
+  debug: false
+  
+  # Download timeout (seconds)
+  download-timeout: 300
